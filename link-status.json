@@ -2,11 +2,11 @@
  "checked": "2026-12-25",
  "counts": {
   "total": 2424,
-  "clickable": 2140,
-  "ok": 2102,
-  "moved": 1,
-  "blocked": 225,
-  "dead": 96
+  "clickable": 2170,
+  "ok": 2085,
+  "moved": 18,
+  "blocked": 167,
+  "dead": 154
  },
  "links": {
   "112.public.lu": {
@@ -28,9 +28,9 @@
    "checked": "2026-12-25"
   },
   "4igspacedefence.com": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "5gspacelab.uni.lu": {
@@ -65,10 +65,10 @@
   },
   "aaf.mil.al": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "aal.mil": {
    "ok": true,
@@ -108,10 +108,10 @@
   },
   "acc.army.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "ace.ontariotechu.ca": {
    "ok": true,
@@ -133,10 +133,11 @@
   },
   "acq.osd.mil": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
+   "fails": 1,
+   "result": "dead",
    "checked": "2026-12-25",
-   "www": true
+   "www": true,
+   "why": "ENOTFOUND"
   },
   "acqirc.org": {
    "ok": true,
@@ -218,22 +219,23 @@
   },
   "aee.gob.es": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "aei.org": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "aerb.gov.in": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ECONNRESET"
   },
   "aero.cz": {
    "ok": true,
@@ -243,9 +245,10 @@
   },
   "aeroespacial.sener": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_SOCKET"
   },
   "aeroindia.gov.in": {
    "ok": true,
@@ -299,7 +302,7 @@
   "afa.org": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "afcea-bonn.org": {
@@ -322,7 +325,7 @@
   },
   "afda.fi": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -493,8 +496,10 @@
   "akademia.mil.pl": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.wojsko-polskie.pl/aszwoj/"
   },
   "akmc.gov.al/en/home": {
    "ok": true,
@@ -558,7 +563,7 @@
   },
   "alsalam.aero": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -590,7 +595,7 @@
   "americamakes.us": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "amo.cz": {
@@ -649,9 +654,10 @@
   },
   "antonov.com": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "aobp.cz": {
    "ok": true,
@@ -667,10 +673,10 @@
   },
   "aos.sk": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "aotd.lt": {
    "ok": false,
@@ -680,9 +686,10 @@
   },
   "apambiente.pt/prevencao-e-gestao-de-riscos/protecao-radiologica": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "apexaccelerators.us": {
    "ok": true,
@@ -722,16 +729,17 @@
   },
   "arcwerx.dso.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
   },
   "arcyber.army.mil": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "400"
   },
   "area55.ca": {
    "ok": true,
@@ -747,7 +755,7 @@
   },
   "ari.army.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -859,9 +867,10 @@
   },
   "arquus-defense.com": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "arsenal-bg.com": {
    "ok": false,
@@ -878,7 +887,7 @@
   "asc.com.au": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "asca.gov.au": {
@@ -920,9 +929,10 @@
   },
   "asig.gov.al": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "asio.gov.au": {
    "ok": true,
@@ -931,10 +941,11 @@
    "checked": "2026-12-25"
   },
   "asis.gov.au": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "ok",
+   "checked": "2026-12-25",
+   "www": true
   },
   "aspi.org.au": {
    "ok": false,
@@ -956,9 +967,10 @@
   },
   "atadastral.co.uk": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_SOCKET"
   },
   "atec.army.mil": {
    "ok": true,
@@ -969,7 +981,7 @@
   "athlonavia.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "ati.org": {
@@ -1066,8 +1078,10 @@
   "baainbw.de": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw"
   },
   "babcockinternational.com": {
    "ok": true,
@@ -1137,9 +1151,10 @@
   },
   "bel-india.in": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "beretta.com": {
    "ok": true,
@@ -1287,9 +1302,10 @@
   },
   "brahmos.com": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_SOCKET"
   },
   "brainporteindhoven.com/the-gate/en": {
    "ok": true,
@@ -1312,12 +1328,12 @@
   "british-business-bank.co.uk": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "brodosplit.hr": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "EAI_AGAIN"
@@ -1360,7 +1376,7 @@
   },
   "buntaraerospace.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -1433,14 +1449,15 @@
   },
   "caes.com": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
   "caissedesdepots.fr": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "calian.com": {
@@ -1451,9 +1468,10 @@
   },
   "calidus.ae": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "500"
   },
   "callenlenz.com": {
    "ok": true,
@@ -1518,8 +1536,10 @@
   "cansec.ca": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://cansec.com/"
   },
   "castelion.com": {
    "ok": true,
@@ -1549,13 +1569,15 @@
    "ok": true,
    "fails": 0,
    "result": "ok",
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "www": true
   },
   "cbkpan.pl": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "cbp.gov": {
    "ok": true,
@@ -1667,9 +1689,10 @@
   },
   "cesk.gov.al": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "CERT_HAS_EXPIRED"
   },
   "cesmii.org": {
    "ok": true,
@@ -1744,9 +1767,9 @@
    "checked": "2026-12-25"
   },
   "cir.bundeswehr.de": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "cisa.gov": {
@@ -1775,9 +1798,10 @@
   },
   "cmre.nato.int": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE"
   },
   "cms.polsci.ku.dk/english": {
    "ok": true,
@@ -1800,7 +1824,7 @@
   "cnas.org": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "cnes.fr": {
@@ -1810,9 +1834,9 @@
    "checked": "2026-12-25"
   },
   "cni.es": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "cnm.ati.org": {
@@ -1823,7 +1847,7 @@
   },
   "cnnd.crawford.anu.edu.au": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -1841,17 +1865,18 @@
    "checked": "2026-12-25"
   },
   "coecwo.org": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "coedat.nato.int": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
+   "fails": 1,
+   "result": "dead",
    "checked": "2026-12-25",
-   "www": true
+   "www": true,
+   "why": "ENOTFOUND"
   },
   "coemed.org": {
    "ok": true,
@@ -1867,16 +1892,18 @@
   },
   "college.police.uk": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "coltcz.com": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.domena.cz/"
   },
   "coltczgroup.com": {
    "ok": true,
@@ -1898,9 +1925,10 @@
   },
   "comd.bg": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "communications.sectra.com": {
    "ok": true,
@@ -1916,9 +1944,10 @@
   },
   "community.dasa.service.mod.uk/ideasmarketplace/s/login": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "constellr.com": {
    "ok": true,
@@ -1940,9 +1969,10 @@
   },
   "cornerstone.army.mil": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ETIMEDOUT"
   },
   "counterspaceexpo.com": {
    "ok": true,
@@ -1976,7 +2006,7 @@
   },
   "cranfield.ac.uk": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "502"
@@ -2025,9 +2055,10 @@
   },
   "csc.gov.ae": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_SOCKET"
   },
   "cse-cst.gc.ca": {
    "ok": true,
@@ -2129,7 +2160,7 @@
   },
   "cybersparkil.org": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -2250,7 +2281,7 @@
   },
   "datc.sae-itc.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -2391,7 +2422,7 @@
   },
   "defencetrailblazer.com.au": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -2517,11 +2548,10 @@
    "checked": "2026-12-25"
   },
   "defesa.gov.pt": {
-   "ok": false,
-   "fails": 1,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "ok": true,
+   "fails": 0,
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "defsecintel.com": {
    "ok": true,
@@ -2532,8 +2562,10 @@
   "deftech.sk": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.deftech.eu/"
   },
   "deftools.com": {
    "ok": true,
@@ -2639,10 +2671,10 @@
   },
   "difesa.it": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "digantara.co.in": {
    "ok": true,
@@ -2770,9 +2802,10 @@
   },
   "drdo.gov.in": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "dronamics.com": {
    "ok": true,
@@ -2838,8 +2871,10 @@
   "dsrbank.com": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://sedo.com/search/details/?partnerid=324561&language=us&domain=dsrbank.com&origin=sales_lander_15&utm_medium=Parking&utm_campaign=offerpage"
   },
   "dssi.sk": {
    "ok": true,
@@ -2862,8 +2897,10 @@
   "dstl.gov.uk": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory"
   },
   "dtaq.re.kr": {
    "ok": true,
@@ -2951,9 +2988,9 @@
    "checked": "2026-12-25"
   },
   "edisoft.pt": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "edrmagazine.eu": {
@@ -2970,9 +3007,10 @@
   },
   "eeae.gr/en": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "eeas.europa.eu/eeas/strategic-compass-security-and-defence-1_en": {
    "ok": true,
@@ -3066,10 +3104,10 @@
   },
   "elmec.ro": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "EAI_AGAIN"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "elroyair.com": {
    "ok": true,
@@ -3128,13 +3166,13 @@
   "endurosat.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "energy.gov/nnsa/powering-navy": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "enforcetac.com": {
@@ -3169,9 +3207,10 @@
   },
   "eodcoe.org": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "CERT_HAS_EXPIRED"
   },
   "eos-aus.com": {
    "ok": true,
@@ -3277,9 +3316,10 @@
   },
   "eurenco.com": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "eurodefense.tech": {
    "ok": true,
@@ -4147,9 +4187,10 @@
   },
   "fad.di.dk": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "404"
   },
   "fak.dk": {
    "ok": true,
@@ -4172,7 +4213,7 @@
   "fbi.gov": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "fe-ddis.dk": {
@@ -4212,9 +4253,9 @@
    "checked": "2026-12-25"
   },
   "feri.um.si": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "ffi.no": {
@@ -4255,10 +4296,10 @@
   },
   "fitr.mk": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "fixar.pro": {
    "ok": true,
@@ -4275,7 +4316,7 @@
   "flightglobal.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "fmi.dk": {
@@ -4353,9 +4394,8 @@
   "forth.gr": {
    "ok": true,
    "fails": 0,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "fotona.com": {
    "ok": true,
@@ -4383,9 +4423,10 @@
   },
   "frstrategie.org": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "fshn.edu.al": {
    "ok": true,
@@ -4425,10 +4466,10 @@
   },
   "gami.gov.sa": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "gatehousesatcom.com": {
    "ok": false,
@@ -4516,9 +4557,10 @@
   },
   "gip.gov.sa": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ETIMEDOUT"
   },
   "gitai.tech": {
    "ok": true,
@@ -4575,15 +4617,15 @@
    "checked": "2026-12-25"
   },
   "gov.il": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "gov.il/en/departments/israel_national_cyber_directorate": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "gov.me": {
@@ -4612,42 +4654,42 @@
   },
   "gov.pl/web/abw": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "gov.pl/web/aw": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "gov.pl/web/obrona-narodowa": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "gov.pl/web/skw": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "gov.pl/web/sww": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "gov.sa": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -4810,7 +4852,7 @@
   },
   "guardtime.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -5035,16 +5077,17 @@
   },
   "home.army.mil/campbell/eaglewerx": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
-  },
-  "home.army.mil/wsmr": {
-   "ok": false,
    "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "home.army.mil/wsmr": {
+   "ok": false,
+   "fails": 2,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "honvedelem.hu": {
    "ok": false,
@@ -5119,17 +5162,17 @@
    "checked": "2026-12-25"
   },
   "hyundai-holdings.com": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "hyundai-rotem.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "hyundai-wia.com": {
    "ok": true,
@@ -5141,7 +5184,7 @@
   "i-hls.com": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "i-qps.net": {
@@ -5163,10 +5206,11 @@
    "checked": "2026-12-25"
   },
   "iai.it": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "ok",
+   "checked": "2026-12-25",
+   "www": true
   },
   "iar.ro": {
    "ok": true,
@@ -5200,7 +5244,7 @@
   },
   "iceni.tech": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -5243,16 +5287,17 @@
   },
   "idef.com.tr": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
-  },
-  "idex.gov.in": {
-   "ok": false,
    "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+  },
+  "idex.gov.in": {
+   "ok": false,
+   "fails": 2,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "idexuae.ae": {
    "ok": true,
@@ -5317,9 +5362,9 @@
    "checked": "2026-12-25"
   },
   "iitsec.org": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "ijs.si": {
@@ -5463,7 +5508,7 @@
   },
   "innovaero.com.au": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "EAI_AGAIN"
@@ -5471,7 +5516,7 @@
   "innovationisrael.org.il": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "inobat.eu": {
@@ -5481,9 +5526,9 @@
    "checked": "2026-12-25"
   },
   "inoe.ro": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "insait.ai": {
@@ -5578,9 +5623,10 @@
   },
   "ipri.pt": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "iqcapital.vc": {
    "ok": true,
@@ -5711,7 +5757,7 @@
   },
   "itrust.sutd.edu.sg": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -5723,10 +5769,11 @@
    "checked": "2026-12-25"
   },
   "ium.pt": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "ok",
+   "checked": "2026-12-25",
+   "www": true
   },
   "ivchenko-progress.com/?lang=en": {
    "ok": true,
@@ -5828,11 +5875,10 @@
    "checked": "2026-12-25"
   },
   "kacst.gov.sa": {
-   "ok": false,
-   "fails": 1,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "ok": true,
+   "fails": 0,
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "kaitseinvesteeringud.ee": {
    "ok": true,
@@ -5854,9 +5900,10 @@
   },
   "kalejetengines.com/en": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "kam.lt": {
    "ok": false,
@@ -5945,7 +5992,7 @@
   },
   "kesselrun.af.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -5971,9 +6018,10 @@
   },
   "kida.re.kr": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "kindredcapital.vc": {
    "ok": true,
@@ -6006,10 +6054,12 @@
    "checked": "2026-12-25"
   },
   "kki.hu": {
-   "ok": true,
+   "ok": false,
    "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://hiia.hu/"
   },
   "knds.com": {
    "ok": true,
@@ -6042,9 +6092,9 @@
    "checked": "2026-12-25"
   },
   "kongsberg.com": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "kongsbergmaritime.com": {
@@ -6115,9 +6165,9 @@
    "checked": "2026-12-25"
   },
   "ksat.no": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "ktu.edu": {
@@ -6314,9 +6364,9 @@
    "checked": "2026-12-25"
   },
   "lmt.lv": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "lockheedmartin.com": {
@@ -6363,7 +6413,7 @@
   },
   "luch.kyiv.ua": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -6485,7 +6535,7 @@
   },
   "marqueventures.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "EAI_AGAIN"
@@ -6553,9 +6603,10 @@
   },
   "mda.mil": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ETIMEDOUT"
   },
   "mda.space": {
    "ok": true,
@@ -6565,10 +6616,10 @@
   },
   "medicine.ekmd.huji.ac.il/en/IRMM/Pages/default.aspx": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "mediwound.com": {
    "ok": true,
@@ -6584,7 +6635,7 @@
   },
   "meico.gov.al": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -6656,9 +6707,9 @@
    "checked": "2026-12-25"
   },
   "mil.lv": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "mil.mk": {
@@ -6682,7 +6733,7 @@
   "milipol.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "milipolindia.com": {
@@ -6759,10 +6810,10 @@
   },
   "mke.gov.tr": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "mmc.vc": {
    "ok": true,
@@ -6790,17 +6841,19 @@
   },
   "mod.go.jp": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
+   "fails": 1,
+   "result": "dead",
    "checked": "2026-12-25",
-   "www": true
+   "www": true,
+   "why": "ENOTFOUND"
   },
   "mod.go.jp/atla": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
+   "fails": 1,
+   "result": "dead",
    "checked": "2026-12-25",
-   "www": true
+   "www": true,
+   "why": "ENOTFOUND"
   },
   "mod.gov.ae": {
    "ok": false,
@@ -6812,8 +6865,7 @@
    "ok": true,
    "fails": 0,
    "result": "ok",
-   "checked": "2026-12-25",
-   "www": true
+   "checked": "2026-12-25"
   },
   "mod.gov.il": {
    "ok": true,
@@ -6841,10 +6893,10 @@
   },
   "mod.gov.sa": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "mod.gov.ua": {
    "ok": true,
@@ -6891,10 +6943,10 @@
   },
   "morm.gov.mk": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "mosr.sk": {
    "ok": true,
@@ -6923,9 +6975,8 @@
   "mrs.fel.cvut.cz": {
    "ok": true,
    "fails": 0,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "mscoe.org": {
    "ok": true,
@@ -6947,9 +6998,10 @@
   },
   "msu.edu.tr": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ECONNREFUSED"
   },
   "msubs.com": {
    "ok": true,
@@ -7079,10 +7131,11 @@
   },
   "navair.navy.mil": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
+   "fails": 1,
+   "result": "dead",
    "checked": "2026-12-25",
-   "www": true
+   "www": true,
+   "why": "ENOTFOUND"
   },
   "navair.navy.mil/nawcad": {
    "ok": true,
@@ -7118,10 +7171,10 @@
   },
   "navalx.navy.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "navantia.es": {
    "ok": true,
@@ -7334,7 +7387,7 @@
   },
   "nestoras.ee.auth.gr/publications.html": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -7593,7 +7646,7 @@
   "nsri.nebraska.edu": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "nssif.gov.uk": {
@@ -7616,14 +7669,15 @@
   },
   "ntro.gov.in": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "ntservice.lt": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "nuclear.ntua.gr": {
@@ -7639,9 +7693,9 @@
    "checked": "2026-12-25"
   },
   "nuou.org.ua": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "nupi.no": {
@@ -7652,10 +7706,11 @@
   },
   "nurolmakina.com.tr": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
+   "fails": 1,
+   "result": "dead",
    "checked": "2026-12-25",
-   "www": true
+   "www": true,
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "nvu.bg": {
    "ok": true,
@@ -7665,10 +7720,10 @@
   },
   "nwdc.navy.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "nystec.com": {
    "ok": true,
@@ -7884,9 +7939,10 @@
   },
   "overwatch.co.uk": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "oxford.space": {
    "ok": true,
@@ -7902,10 +7958,10 @@
   },
   "p1.dso.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "pacom.mil": {
    "ok": true,
@@ -7994,9 +8050,10 @@
   },
   "pesco.europa.eu": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "pet.dk": {
    "ok": true,
@@ -8049,7 +8106,7 @@
   "plexal.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "plextek.com": {
@@ -8060,7 +8117,7 @@
   },
   "ploughshareinnovations.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "UND_ERR_CONNECT_TIMEOUT"
@@ -8229,9 +8286,10 @@
   },
   "quantumdelta.nl": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_SOCKET"
   },
   "qub.ac.uk": {
    "ok": true,
@@ -8375,8 +8433,7 @@
    "ok": true,
    "fails": 0,
    "result": "ok",
-   "checked": "2026-12-25",
-   "www": true
+   "checked": "2026-12-25"
   },
   "rina.org.uk": {
    "ok": true,
@@ -8399,7 +8456,7 @@
   "riverlane.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "rma.ac.be": {
@@ -8488,10 +8545,10 @@
   },
   "romarm.ro": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "roshel.com": {
    "ok": true,
@@ -8532,7 +8589,7 @@
   "rtx.com": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "ru.is/en": {
@@ -8627,10 +8684,10 @@
   },
   "sami.com.sa": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "samsik.dk/en": {
    "ok": true,
@@ -8646,9 +8703,10 @@
   },
   "sang.gov.sa": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "timeout"
   },
   "saronic.com": {
    "ok": true,
@@ -8659,7 +8717,7 @@
   "sas-tech.gr": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "sasad.org.tr": {
@@ -8780,10 +8838,10 @@
   },
   "sdl.usu.edu": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "sdsc-uk.co.uk": {
    "ok": true,
@@ -8870,9 +8928,9 @@
    "checked": "2026-12-25"
   },
   "seouladex.com": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "seraphim.vc": {
@@ -8882,15 +8940,15 @@
    "checked": "2026-12-25"
   },
   "ses.com": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "sestan-busch.com": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "setha.army.gr": {
@@ -8912,16 +8970,19 @@
    "checked": "2026-12-25"
   },
   "sgdsn.gouv.fr": {
-   "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
-  },
-  "shabak.gov.il": {
    "ok": true,
    "fails": 0,
    "result": "ok",
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "www": true
+  },
+  "shabak.gov.il": {
+   "ok": false,
+   "fails": 0,
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://maintenance.gov.il/error_page.htm??"
   },
   "shape.nato.int": {
    "ok": true,
@@ -9022,9 +9083,10 @@
   },
   "sis.gov.sk": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "sis.gov.uk": {
    "ok": false,
@@ -9186,10 +9248,10 @@
   },
   "software.af.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "sofweek.org": {
    "ok": true,
@@ -9248,8 +9310,10 @@
   "sova.gov.si": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.gov.si/drzavna-uprava/vladne-sluzbe/slovenska-obvescevalno-varnostna-agencija/"
   },
   "space-agency.public.lu": {
    "ok": true,
@@ -9283,7 +9347,7 @@
   },
   "spacecamp.dso.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -9345,15 +9409,17 @@
   },
   "ssa.gov.sa": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ETIMEDOUT"
   },
   "ssb.gov.tr": {
    "ok": true,
    "fails": 0,
    "result": "ok",
-   "checked": "2026-12-25"
+   "checked": "2026-12-25",
+   "www": true
   },
   "ssc.spaceforce.mil": {
    "ok": true,
@@ -9442,16 +9508,17 @@
   },
   "stm.com.tr": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
-  },
-  "sto.nato.int": {
-   "ok": false,
    "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+  },
+  "sto.nato.int": {
+   "ok": false,
+   "fails": 2,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "stokespace.com": {
    "ok": true,
@@ -9643,8 +9710,10 @@
   "tawazun.ae": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.tawazun.gov.ae/"
   },
   "tccc.org.ua/en": {
    "ok": true,
@@ -9725,10 +9794,11 @@
    "checked": "2026-12-25"
   },
   "tekever.com": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "ok",
+   "checked": "2026-12-25",
+   "www": true
   },
   "teknofest.org": {
    "ok": true,
@@ -9755,16 +9825,17 @@
    "checked": "2026-12-25"
   },
   "terma.com": {
-   "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
-  },
-  "terra-labo.jp": {
    "ok": true,
    "fails": 0,
    "result": "ok",
    "checked": "2026-12-25"
+  },
+  "terra-labo.jp": {
+   "ok": true,
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "terradepth.com": {
    "ok": true,
@@ -9774,7 +9845,7 @@
   },
   "tesseract.af.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -9794,7 +9865,7 @@
   "thalesgroup.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "thayermahan.com": {
@@ -9909,7 +9980,7 @@
   },
   "tradoc.mil.al": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -9966,9 +10037,10 @@
   },
   "tua.gov.tr": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ECONNREFUSED"
   },
   "tubitak.gov.tr": {
    "ok": true,
@@ -10513,9 +10585,9 @@
    "checked": "2026-12-25"
   },
   "wildhornets.com.ua": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "wim.mil.pl/en": {
@@ -10586,9 +10658,10 @@
   },
   "www.acq.osd.mil/asds/dmea": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.acsl.co.jp/en": {
    "ok": true,
@@ -10604,10 +10677,10 @@
   },
   "www.acttm.ro": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "www.adanidefence.com": {
    "ok": false,
@@ -10630,7 +10703,7 @@
   "www.advent.energy": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.aedportugal.pt": {
@@ -10817,9 +10890,10 @@
   },
   "www.armyacademy.ro": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "www.arnes.si/en": {
    "ok": true,
@@ -10877,7 +10951,7 @@
   },
   "www.aspilsan.com/en": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -11004,9 +11078,10 @@
   },
   "www.bayanat.ai": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "CERT_HAS_EXPIRED"
   },
   "www.bayern-chemie.com": {
    "ok": true,
@@ -11039,10 +11114,12 @@
    "checked": "2026-12-25"
   },
   "www.bhe-mw.eu": {
-   "ok": true,
+   "ok": false,
    "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://bhe-corp.com/"
   },
   "www.birdf.com": {
    "ok": true,
@@ -11119,7 +11196,7 @@
   "www.bsel.co.il": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.bubbletech.ca": {
@@ -11131,7 +11208,7 @@
   "www.buckleysystems.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.burjeelholdings.com": {
@@ -11262,9 +11339,10 @@
   },
   "www.ciemat.es": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.ciirc.cvut.cz/en": {
    "ok": true,
@@ -11297,11 +11375,10 @@
    "checked": "2026-12-25"
   },
   "www.cncs.gov.pt": {
-   "ok": false,
-   "fails": 1,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "fetch failed"
+   "ok": true,
+   "fails": 0,
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "www.cnit.it": {
    "ok": true,
@@ -11365,14 +11442,14 @@
   },
   "www.counterdrone.co.nz": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
   },
   "www.cpdnp.jp": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -11475,7 +11552,7 @@
   },
   "www.cyborgdynamics.com.au": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -11495,8 +11572,10 @@
   "www.datapatterns.co.in": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.datapatternsindia.com/"
   },
   "www.dearsan.com": {
    "ok": true,
@@ -11519,7 +11598,7 @@
   "www.defence.gr/en": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.defencebattlelab.com": {
@@ -11530,7 +11609,7 @@
   },
   "www.definefinland.fi": {
    "ok": true,
-   "fails": 0,
+   "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "500"
@@ -11543,10 +11622,10 @@
   },
   "www.dicom.cz": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "www.diu.mil": {
    "ok": true,
@@ -11628,7 +11707,7 @@
   },
   "www.eisp.co": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -11731,10 +11810,10 @@
   },
   "www.enusa.es": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.environics.fi": {
    "ok": true,
@@ -11852,10 +11931,10 @@
   },
   "www.fanr.gov.ae": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.farnboroughairshow.com": {
    "ok": true,
@@ -11884,9 +11963,8 @@
   "www.finki.ukim.mk": {
    "ok": true,
    "fails": 0,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "www.firepoint.info": {
    "ok": true,
@@ -12239,9 +12317,8 @@
   "www.hmarzenal.hu": {
    "ok": true,
    "fails": 0,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "www.hsantalucia.it": {
    "ok": true,
@@ -12305,14 +12382,14 @@
   },
   "www.ida.org": {
    "ok": true,
-   "fails": 0,
+   "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "404"
   },
   "www.ida.org/ida-ffrdcs/science-and-technology-policy-institute": {
    "ok": true,
-   "fails": 0,
+   "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "404"
@@ -12343,7 +12420,7 @@
   },
   "www.igg.ae": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -12356,9 +12433,10 @@
   },
   "www.iict.bas.bg": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ETIMEDOUT"
   },
   "www.iiim.is": {
    "ok": true,
@@ -12423,7 +12501,7 @@
   "www.imt.ro": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.imt.si": {
@@ -12452,9 +12530,10 @@
   },
   "www.inegi.pt/en": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "www.inesctec.pt": {
    "ok": true,
@@ -12470,9 +12549,10 @@
   },
   "www.innosimulation.com": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.inovytec.com": {
    "ok": true,
@@ -12536,9 +12616,10 @@
   },
   "www.iri.upc.edu": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "www.irt-saintexupery.com": {
    "ok": true,
@@ -12579,7 +12660,7 @@
   "www.it.pt": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "www.it4i.cz/en": {
@@ -12650,7 +12731,7 @@
   },
   "www.kaimrc.med.sa": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -12687,10 +12768,10 @@
   },
   "www.ki.si": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "www.kims.re.kr": {
    "ok": true,
@@ -12766,10 +12847,10 @@
   },
   "www.krit.re.kr": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.kromek.com": {
    "ok": true,
@@ -12821,7 +12902,7 @@
   },
   "www.lanl.gov": {
    "ok": true,
-   "fails": 0,
+   "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "404"
@@ -12913,9 +12994,8 @@
   "www.made-cc.eu": {
    "ok": true,
    "fails": 0,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "www.makeuk.org/defence": {
    "ok": true,
@@ -12967,23 +13047,24 @@
   },
   "www.med.navy.mil/Naval-Medical-Research-Command": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "404"
   },
   "www.medical.mil.kr": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
   },
   "www.meteksan.com": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "www.metlen.com": {
    "ok": true,
@@ -13011,9 +13092,10 @@
   },
   "www.midhani-india.in": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.mii.lt/en/structure/scientific-subdivisions/blockchain-and-quantum-technologies-group": {
    "ok": true,
@@ -13113,22 +13195,24 @@
   },
   "www.nawah.ae": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
   "www.nbc-sys.com": {
-   "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
-  },
-  "www.nbce.ro": {
    "ok": false,
    "fails": 1,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "ENOTFOUND"
+   "why": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME"
+  },
+  "www.nbce.ro": {
+   "ok": false,
+   "fails": 2,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "ECONNREFUSED"
   },
   "www.nccuk.com": {
    "ok": true,
@@ -13138,10 +13222,10 @@
   },
   "www.ncema.gov.ae": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.ndc.nato.int": {
    "ok": false,
@@ -13163,9 +13247,10 @@
   },
   "www.nemzetilaborok.nkfih.gov.hu/quantum-information-national-laboratory/about": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.netcetera.com": {
    "ok": true,
@@ -13175,7 +13260,7 @@
   },
   "www.netma.nato.int": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -13207,8 +13292,10 @@
   "www.nexter-group.fr/en/our-brand/mecar": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://knds.com/fr/filiales/knds-france"
   },
   "www.nextflex.us": {
    "ok": true,
@@ -13236,7 +13323,7 @@
   },
   "www.nimts.gr": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -13520,8 +13607,10 @@
   "www.prociv.pt": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://prociv.gov.pt/pt/home/"
   },
   "www.proengin.com/en": {
    "ok": true,
@@ -13579,7 +13668,7 @@
   },
   "www.raf.mod.uk/our-organisation/squadrons/216-squadron": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "404"
@@ -13658,7 +13747,7 @@
   },
   "www.remotetraumamanagement.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -13671,9 +13760,10 @@
   },
   "www.repkon.com.tr/en": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "404"
   },
   "www.retia.eu": {
    "ok": true,
@@ -13719,10 +13809,10 @@
   },
   "www.rkb.lv": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.rmc-cmr.ca": {
    "ok": true,
@@ -13811,8 +13901,10 @@
   "www.sanitaetsdienst-bundeswehr.de": {
    "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.bundeswehr.de/de/organisation/unterstuetzungsbereich/sanitaetsdienst"
   },
   "www.sav.sk/?lang=en&doc=ins-org-ins&institute_no=53": {
    "ok": true,
@@ -13834,10 +13926,10 @@
   },
   "www.scumc.ro": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "ETIMEDOUT"
   },
   "www.sea.co.uk": {
    "ok": true,
@@ -13937,7 +14029,7 @@
   },
   "www.silverfoxtraining.co.uk": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -13998,7 +14090,7 @@
   },
   "www.sistemska-tehnika.si": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -14011,9 +14103,10 @@
   },
   "www.smartcom.bg": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "timeout"
   },
   "www.smithsdetection.com": {
    "ok": true,
@@ -14029,9 +14122,10 @@
   },
   "www.sogin.it": {
    "ok": true,
-   "fails": 0,
-   "result": "ok",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
   },
   "www.sonardyne.com": {
    "ok": true,
@@ -14058,9 +14152,9 @@
    "checked": "2026-12-25"
   },
   "www.space.bas.bg": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "www.space.dtu.dk/english": {
@@ -14101,9 +14195,10 @@
   },
   "www.spaceoffice.nl/en": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "CERT_HAS_EXPIRED"
   },
   "www.spacescience.ro": {
    "ok": true,
@@ -14113,7 +14208,7 @@
   },
   "www.srmrc.nihr.ac.uk": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
@@ -14127,7 +14222,7 @@
   "www.ssmc.ae": {
    "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "www.sst.dk/vidensbase/straalebeskyttelse": {
@@ -14169,9 +14264,8 @@
   "www.strath.ac.uk": {
    "ok": true,
    "fails": 0,
-   "result": "dead",
-   "checked": "2026-12-25",
-   "why": "timeout"
+   "result": "ok",
+   "checked": "2026-12-25"
   },
   "www.sunlight-group.com": {
    "ok": true,
@@ -14308,13 +14402,13 @@
   "www.thalesgroup.com/en/countries/europe/united-kingdom": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.thalesgroup.com/en/worldwide/australia": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.the-mtc.org": {
@@ -14356,7 +14450,7 @@
   "www.tonboimaging.com": {
    "ok": true,
    "fails": 0,
-   "result": "ok",
+   "result": "blocked",
    "checked": "2026-12-25"
   },
   "www.trackwell.com": {
@@ -14402,9 +14496,9 @@
    "checked": "2026-12-25"
   },
   "www.ui.sav.sk": {
-   "ok": false,
+   "ok": true,
    "fails": 0,
-   "result": "blocked",
+   "result": "ok",
    "checked": "2026-12-25"
   },
   "www.ujd.gov.sk": {
@@ -14493,10 +14587,10 @@
   },
   "www.uvn.cz/en": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.uvn.sk": {
    "ok": true,
@@ -14565,10 +14659,12 @@
    "checked": "2026-12-25"
   },
   "www.vvubrno.cz": {
-   "ok": true,
+   "ok": false,
    "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "result": "moved",
+   "checked": "2026-12-25",
+   "moved": true,
+   "why": "https://www.vvu.cz/"
   },
   "www.vzlu.cz": {
    "ok": true,
@@ -14614,9 +14710,10 @@
   },
   "www.wojsko-polskie.pl/wat": {
    "ok": false,
-   "fails": 0,
-   "result": "blocked",
-   "checked": "2026-12-25"
+   "fails": 1,
+   "result": "dead",
+   "checked": "2026-12-25",
+   "why": "UND_ERR_SOCKET"
   },
   "www.wsense.it": {
    "ok": true,
@@ -14632,10 +14729,10 @@
   },
   "www.yahsat.com": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
-   "why": "timeout"
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   },
   "www.york.ac.uk/assuring-autonomy": {
    "ok": true,
@@ -14700,7 +14797,7 @@
   },
   "yuma.army.mil": {
    "ok": false,
-   "fails": 1,
+   "fails": 2,
    "result": "dead",
    "checked": "2026-12-25",
    "why": "ENOTFOUND"
