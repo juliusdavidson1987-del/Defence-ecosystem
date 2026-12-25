@@ -1,0 +1,37 @@
+name: Supplier links
+
+# Once a month: read the MOD's published payments, US defence contract records and new contract award
+# notices, work out which organisations on the map supply which, and save the result to suppliers.json.
+
+on:
+  schedule:
+    - cron: '35 3 3 * *'       # 03:35 UTC on the 3rd of each month
+  workflow_dispatch:           # or run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  suppliers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+
+      - name: Read the payment and contract records
+        run: node scripts/fetch-suppliers.mjs data.json --write=suppliers.json
+
+      - name: Save the results
+        run: |
+          git add suppliers.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name  "ecosystem-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "chore: supplier links ($(date -u +%Y-%m-%d))"
+          for attempt in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            git pull --rebase origin "$GITHUB_REF_NAME"
+          done
+          echo "Could not push after 5 attempts"; exit 1

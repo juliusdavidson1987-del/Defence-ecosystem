@@ -1,0 +1,37 @@
+name: Open calls and tenders
+
+# Every morning: read Find a Tender and Contracts Finder, keep the defence and security notices
+# that are still open, and save them to calls.json for the page to show.
+
+on:
+  schedule:
+    - cron: '15 5 * * *'       # 05:15 UTC daily
+  workflow_dispatch:           # or run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  calls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+
+      - name: Read the two feeds
+        run: node scripts/fetch-calls.mjs --write=calls.json
+
+      - name: Save the results
+        run: |
+          git add calls.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name  "ecosystem-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "chore: open calls ($(date -u +%Y-%m-%d))"
+          for attempt in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            git pull --rebase origin "$GITHUB_REF_NAME"
+          done
+          echo "Could not push after 5 attempts"; exit 1
