@@ -1,0 +1,130 @@
+# Websites whose icon must not be used on the map. One per line; the reason goes after the #.
+# --- national, military or alliance emblems: protected, and could make the map look official
+ndc.ac.ae               # military college crest
+defence-institute.be    # military crest
+govcert.bg              # state emblem
+rndc.bg                 # military college crest
+dar.bg                  # state emblem
+naval-acad.bg           # military crest
+nvu.bg                  # military crest
+cnsc-ccsn.gc.ca         # Government of Canada symbol
+science.gc.ca           # Government of Canada symbol
+cyber.gc.ca             # Government of Canada symbol
+cse-cst.gc.ca           # Government of Canada symbol
+ised-isde.canada.ca     # Government of Canada symbol
+jcbrncoe.org            # NATO emblem
+ccdcoe.org              # NATO centre
+cimic-coe.org           # NATO emblem
+ciedcoe.org             # NATO emblem
+coecsw.org              # NATO emblem
+enseccoe.org            # NATO centre
+iamd-coe.org            # NATO emblem
+japcc.org               # NATO emblem
+marseccoe.org           # NATO centre
+milengcoe.org           # NATO emblem
+coemed.org              # NATO centre
+mscoe.org               # NATO centre
+nmwcoe.org              # NATO centre
+space-coe.org           # NATO emblem
+stratcomcoe.org         # NATO emblem
+natodays.cz             # NATO name and emblem
+nationalesicherheitsstrategie.de # federal eagle
+samsik.dk               # royal crown
+fmi.dk                  # royal crown
+pet.dk                  # royal crown
+brs.dk                  # royal crown
+eifo.dk                 # royal crown
+fe-ddis.dk              # royal crown
+fak.dk                  # military crest
+baltdefcol.org          # military crest
+kvak.ee                 # military crest
+valisluureamet.ee       # state emblem
+cud-agm.es              # military crest
+unob.cz                 # military crest
+irsem.fr                # French government emblem
+elisme.gr               # military crest
+morh.hr                 # state emblem
+sois-ft.hr              # state emblem
+soa.hr                  # state emblem
+afmc.nic.in             # military crest
+ndc.nic.in              # military crest
+government.is           # state arms
+lhg.is                  # coast guard badge
+mnd.go.kr               # military emblem
+eng.nis.go.kr           # intelligence service seal
+hcpn.gouvernement.lu    # state emblem
+sre.gouvernement.lu     # state emblem
+ma.edu.mk               # military crest
+uknnl.com               # royal crown
+defensie.nl             # state arms
+aivd.nl                 # state arms
+autoriteitnvs.nl        # state arms
+ffi.no                  # state arms
+fma.no                  # state arms
+hfar.pt                 # military crest
+emfa.pt                 # air force badge
+unap.ro                 # state arms
+mta.ro                  # state arms
+inmas.roaf.ro           # air force roundel
+fmv.se                  # state arms
+mcf.se                  # state arms
+fhs.se                  # state arms
+sakerhetspolisen.se     # state arms
+vs.mosr.sk              # military crest
+afit.edu                # US Air Force shield
+usnwc.edu               # US Navy crest
+nps.edu                 # US Navy crest
+usuhs.edu               # US military crest
+nac-dotc.org            # US defence seal
+opcw.org                # treaty organisation emblem
+# --- not the organisation's logo: a default icon, a photo, a blank or a badly cropped picture
+adarga.ai
+cesiumastro.com
+tkmsgroup.com
+danishaerospace.com
+iti.gr
+isinucleare.it
+theiet.org
+shipsforcanada.ca
+sas-tech.gr
+global.jaxa.jp
+hardtask.cz
+mwcoe.org
+idsa.in
+dsaexhibition.com
+uvisionuav.com
+currus.hu
+nubiki.hu
+academiamilitar.pt
+isn.mit.edu
+foreland-shipping.co.uk
+spaceflux.com
+paton.org.ua
+rina.org.uk
+sheffield.ac.uk
+actica.co.uk
+secd-day.messukeskus.com
+landmarcsolutions.com
+vatn.com
+cyberunit.tech
+sossecinc.com
+saskpolytech.ca
+aoceurope.org
+fotona.com
+smartsoundplymouth.co.uk
+mf.ukim.edu.mk
+# --- found on Wikimedia Commons, but not right for the map
+asc.com.au              # a photograph
+realinstitutoelcano.org # a photograph
+verfassungsschutz.de    # federal eagle
+bmvg.de                 # federal eagle
+idf.il                  # military emblem
+etterretningstjenesten.no # state arms
+ndu.edu                 # US military crest
+oref.org.il             # military emblem
+maanpuolustuskorkeakoulu.fi # military crest
+nksc.lt                 # state body
+add.re.kr               # state body
+dapa.go.kr              # state emblem
+zsis.hr                 # state seal
+defense.gouvernement.lu # state emblem
